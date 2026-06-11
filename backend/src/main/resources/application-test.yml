@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+jwt:
+  access-secret: change-me-access-secret-at-least-32-chars
+  refresh-secret: change-me-refresh-secret-at-least-32-chars
+  access-ttl-minutes: 15
+  refresh-ttl-days: 30
+
+app:
+  cors:
+    allowed-origin: http://localhost:3000
